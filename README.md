@@ -94,3 +94,7 @@ Python 3.8 atau lebih baru. Tidak ada dependensi lain.
 ## Lisensi
 
 MIT, lihat berkas [LICENSE](LICENSE).
+
+## Versi Android
+
+Pembersih CSV juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pembersih-data-csv/releases/latest), lalu pasang berkas `pembersih-data-csv-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
